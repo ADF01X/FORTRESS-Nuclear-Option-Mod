@@ -22,7 +22,6 @@ namespace DFB.Fortress
         internal static bool TryPlan(Airbase airbase,bool checkFree,out Plan plan)
         {
             plan=default;
-            if (GameManager.gameState == GameState.Multiplayer || GameManager.gameState == GameState.ServerWaiting) return false;
             if(airbase==null || airbase.disabled || airbase.CurrentHQ==null || airbase.runways==null ||
                 airbase.CurrentHQ.restrictedAircraft.Contains(AircraftRegistry.Key))return false;
             foreach(var runway in airbase.runways.Where(r=>r!=null && r.Takeoff && r.Start!=null && r.End!=null && r.Length>=1000 && r.GetWidth()>=28).OrderByDescending(r=>r.Length))

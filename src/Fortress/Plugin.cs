@@ -10,7 +10,7 @@ namespace DFB.Fortress
     public sealed class Plugin : BaseUnityPlugin
     {
         public const string Id = "local.dfb.fortress";
-        public const string Version = "0.1.2";
+        public const string Version = "0.1.1";
         internal static ManualLogSource Log;
         internal static string DirectoryPath;
         internal static string AssetDigest()
@@ -48,7 +48,6 @@ namespace DFB.Fortress
             liveMode = Array.IndexOf(Environment.GetCommandLineArgs(), "-fortress-live-probe") >= 0;
             if (smokeMode) quitAt = UnityEngine.Time.realtimeSinceStartup + 120f;
             var harmony = new Harmony(Id);
-            FortressOfflineSession.Install(harmony);
             FortressLiveries.Install(harmony, Config);
             FortressLoadoutMenu.Install(harmony);
             FortressTakeoffMusic.Install(this, Config, harmony);
@@ -86,7 +85,7 @@ namespace DFB.Fortress
             harmony.Patch(AccessTools.Method(typeof(Airbase),"AnyHangarsAvailable"),postfix:new HarmonyMethod(typeof(RunwaySpawn),nameof(RunwaySpawn.AnyAvailable)));
             harmony.Patch(AccessTools.Method(typeof(Airbase),"CanSpawnAircraft"),prefix:new HarmonyMethod(typeof(RunwaySpawn),nameof(RunwaySpawn.CanSpawn)));
             harmony.Patch(AccessTools.Method(typeof(Airbase),"TrySpawnAircraft"),prefix:new HarmonyMethod(typeof(RunwaySpawn),nameof(RunwaySpawn.Spawn)));
-            Logger.LogInfo("FORTRESS " + Version + " loaded. Single-player session restrictions and runway deployment hooks are active.");
+            Logger.LogInfo("FORTRESS " + Version + " loaded. Global aircraft registration and runway deployment hooks are active.");
         }
 
         private static bool BeforeGunFire(Gun __instance)

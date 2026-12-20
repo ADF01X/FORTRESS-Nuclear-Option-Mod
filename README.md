@@ -1,10 +1,10 @@
 # FORTRESS Heavy Bomber — Nuclear Option Mod
 
-**Nuclear Option · v0.1.2 Single-Player Public Test · Source Available**
+**Nuclear Option · v0.1.1 Public Test · Source Available**
 
 [Browse the C# source](src/Fortress) · [Controls and cockpit guide](CONTROLS.md) · [Build from source](BUILD.md) · [Credits](ASSET_CREDITS.md)
 
-[Download v0.1.2 and its source archive](https://github.com/ADF01X/FORTRESS-Nuclear-Option-Mod/releases/tag/v0.1.2)
+[Download v0.1.1 and its source archive](https://github.com/ADF01X/FORTRESS-Nuclear-Option-Mod/releases/tag/v0.1.1)
 
 ## AI assistance
 
@@ -28,11 +28,11 @@ FORTRESS is a playable heavy bomber for Nuclear Option, inspired by the aircraft
 
 ## Installation and feedback
 
-Requires **Nuclear Option 0.35 for Windows** and **BepInEx 5**. Download `FORTRESS_0.1.2.dll` from the Release assets and place it in `BepInEx/plugins`, or extract `FORTRESS_0.1.2.zip` beside `NuclearOption.exe`. Install one copy of the DLL and remove the previous version before upgrading. Blueprinter and compatible weapon packs are optional for extra stores.
+Requires **Nuclear Option 0.35 for Windows** and **BepInEx 5**. Download `FORTRESS_0.1.1.dll` from the Release assets and place it in `BepInEx/plugins`, or extract `FORTRESS_0.1.1.zip` beside `NuclearOption.exe`. Install one copy of the DLL and remove the previous version before upgrading. Blueprinter and compatible weapon packs are optional for extra stores.
 
-`FORTRESS_0.1.2_Source.zip` contains the matching source tree and [build instructions](BUILD.md).
+`FORTRESS_0.1.1_Source.zip` contains the matching source tree and [build instructions](BUILD.md).
 
-This release runs in single-player. The plugin blocks network hosting and joining while it is loaded. To play online, remove or disable the FORTRESS DLL and restart the game.
+Single-player is the tested configuration. Multiplayer behavior and balance are unverified.
 
 Feedback on handling, cockpit readability, automatic turret behavior and loadout availability is welcome. When reporting an issue, include the game version, mission or map, enabled mods, reproduction steps and the relevant BepInEx log entries.
 
