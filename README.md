@@ -2,7 +2,7 @@
 
 **Nuclear Option · v0.1.2 Single-Player Public Test · Source Available**
 
-[Controls and cockpit guide](CONTROLS.md) · [Build from source](BUILD.md) · [Credits](ASSET_CREDITS.md)
+[Browse the C# source](src/Fortress) · [Controls and cockpit guide](CONTROLS.md) · [Build from source](BUILD.md) · [Credits](ASSET_CREDITS.md)
 
 [Download v0.1.2 and its source archive](https://github.com/ADF01X/FORTRESS-Nuclear-Option-Mod/releases/tag/v0.1.2)
 
@@ -51,4 +51,3 @@ The top panel is a frame from *Last Day of War*. The three panels below it are t
 ![FORTRESS leaving long contrails above the clouds](cloudtop-contrails.png)
 
 ![FORTRESS airframe in the Ice Contour livery](ice-contour-overview.png)
-
